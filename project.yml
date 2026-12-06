@@ -1,0 +1,19 @@
+
+name: SkenderajCity
+
+options:
+  bundleIdPrefix: com.skenderajcity
+
+targets:
+  SkenderajCity:
+    type: application
+    platform: iOS
+    deploymentTarget: "15.0"
+    sources:
+      - path: ViewController.swift
+      - path: AppDelegate.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.skenderajcity.app
+        GENERATE_INFOPLIST_FILE: YES
+        TARGETED_DEVICE_FAMILY: "1"
